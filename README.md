@@ -1,4 +1,4 @@
-# Akash Prajapati - Personal Portfolio
+# Ajay Kumar - Personal Portfolio
 
 A modern, responsive personal portfolio website built with HTML, CSS, and vanilla JavaScript. This portfolio features a sleek monochrome design with interactive elements and animations, showcasing my skills, projects, and achievements.
 
@@ -65,7 +65,7 @@ A modern, responsive personal portfolio website built with HTML, CSS, and vanill
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/akashprajapati1232/my-portfolio.git
+   git clone https://github.com/ajay-kumar7878/my-portfolio.git
    ```
 
 2. Navigate to the project directory:
@@ -122,7 +122,7 @@ my-portfolio/
 1. **Personal Information**:
    - Update your name, tagline, and description in the `index.html` file
    - Replace placeholder text in the About section with your own information
-   - Update profile image at `assets/images/akash-prajapati.jpg`
+   - Update profile image at `assets/images/profile.jpg`
 
 2. **Projects**:
    - Add your own projects by duplicating the project card structure in the Projects section
@@ -181,7 +181,7 @@ The certificate gallery provides an interactive way to view and download certifi
 - Keyboard navigation support (arrow keys, Escape)
 - Responsive design for all devices
 
-## 🔧 Browser Compatibility
+## wrench Browser Compatibility
 
 The portfolio is tested and works on the following browsers:
 
@@ -227,13 +227,13 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-Akash Prajapati - [akashprajapati1232@gmail.com](mailto:akashprajapati1232@gmail.com)
+Ajay Kumar - [ak511421@gmail.com](mailto:ak511421@gmail.com)
 
-- GitHub: [https://github.com/akashprajapati1232](https://github.com/akashprajapati1232)
-- LinkedIn: [https://www.linkedin.com/in/akash-prajapati1232/](https://www.linkedin.com/in/akash-prajapati1232/)
+- GitHub: [https://github.com/ajay-kumar7878](https://github.com/ajay-kumar7878)
+- LinkedIn: [https://www.linkedin.com/in/ajay-kumar7878/](https://www.linkedin.com/in/ajay-kumar7878/)
 
-Project Link: [https://github.com/akashprajapati1232/my-portfolio](https://github.com/akashprajapati1232/my-portfolio)
+Project Link: [https://github.com/ajay-kumar7878/my-portfolio](https://github.com/ajay-kumar7878/my-portfolio)
 
 ---
 
-Made with ❤️ by Akash Prajapati
+Made with ❤️ by Ajay Kumar

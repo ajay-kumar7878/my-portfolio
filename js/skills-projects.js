@@ -1,6 +1,6 @@
 /*
-* Skills and Projects JavaScript for Akash Prajapati's Portfolio
-* Author: Akash Prajapati
+* Skills and Projects JavaScript for Ajay Kumar's Portfolio
+* Author: Ajay Kumar
 * Version: 1.0
 */
 
@@ -171,7 +171,7 @@ function initProjectModal() {
                 `;
             } else if (projectType === 'portfolio') {
                 modalContent += `
-                    <p>This personal portfolio website showcases my skills, projects, and achievements. It was built with HTML, CSS, and JavaScript, featuring a clean, responsive design with interactive elements.</p>
+                    <p>This personal portfolio website showcases my skills and projects. It was built with HTML, CSS, and JavaScript, featuring a clean, responsive design with interactive elements.</p>
                     <h3>Key Features:</h3>
                     <ul>
                         <li>Responsive design that works on all devices</li>
@@ -192,7 +192,6 @@ function initProjectModal() {
                             <img src="assets/images/portfolio/03-portfolio.png" alt="Portfolio Screenshot 3" class="gallery-img">
                             <img src="assets/images/portfolio/04-portfolio.png" alt="Portfolio Screenshot 4" class="gallery-img">
                             <img src="assets/images/portfolio/05-portfolio.png" alt="Portfolio Screenshot 5" class="gallery-img">
-                            <img src="assets/images/portfolio/06-portfolio.png" alt="Portfolio Screenshot 6" class="gallery-img">
                         </div>
                     </div>
                 `;

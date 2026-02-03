@@ -1,6 +1,6 @@
 /*
-* Lightbox CSS for Akash Prajapati's Portfolio
-* Author: Akash Prajapati
+* Lightbox Styles for Ajay Kumar's Portfolio
+* Author: Ajay Kumar
 * Version: 1.0
 */
 
@@ -126,7 +126,7 @@
     .lightbox-content {
         max-width: 95%;
     }
-    
+
     .lightbox-prev,
     .lightbox-next {
         width: 30px;
@@ -143,12 +143,12 @@
         left: 50%;
         transform: translateX(-50%);
     }
-    
+
     .lightbox-prev,
     .lightbox-next {
         margin: 0 5px;
     }
-    
+
     .lightbox-counter {
         bottom: 80px;
     }

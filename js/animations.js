@@ -1,11 +1,11 @@
 /*
-* Animations JavaScript for Akash Prajapati's Portfolio
-* Author: Akash Prajapati
+* Animations JavaScript for Ajay Kumar's Portfolio
+* Author: Ajay Kumar
 * Version: 1.0
 */
 
 // Wait for the DOM to be fully loaded
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     // Initialize all animation functions
     initParticlesJS();
     initJellyfishAnimation();
@@ -138,7 +138,7 @@ function initJellyfishAnimation() {
     // Check if LottieFiles is loaded
     if (typeof jellyfishPlayer.getLottie === 'function') {
         // Add mouse move event to make jellyfish react to mouse movement
-        document.addEventListener('mousemove', function(e) {
+        document.addEventListener('mousemove', function (e) {
             // Get mouse position relative to the viewport
             const mouseX = e.clientX / window.innerWidth;
             const mouseY = e.clientY / window.innerHeight;
@@ -244,7 +244,7 @@ function createFallbackJellyfishAnimation() {
     heroAnimation.appendChild(jellyfishContainer);
 
     // Add mouse move event to make jellyfish react to mouse movement
-    document.addEventListener('mousemove', function(e) {
+    document.addEventListener('mousemove', function (e) {
         const mouseX = e.clientX / window.innerWidth;
         const mouseY = e.clientY / window.innerHeight;
 

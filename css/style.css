@@ -1,29 +1,44 @@
 /*
-* Main Stylesheet for Akash Prajapati's Portfolio
-* Author: Akash Prajapati
+* Main Stylesheet for Ajay Kumar's Portfolio
+* Author: Ajay Kumar
 * Version: 1.0
 */
 
 /* ===== VARIABLES ===== */
 :root {
     /* Modern Color Palette */
-    --primary: #2563eb;         /* Vibrant blue */
-    --primary-light: #60a5fa;   /* Light blue */
-    --primary-dark: #1e40af;    /* Dark blue */
-    --secondary: #10b981;       /* Emerald green */
-    --secondary-light: #34d399; /* Light green */
-    --accent: #f59e0b;          /* Amber */
-    --accent-light: #fbbf24;    /* Light amber */
-    --background-dark: #0f172a; /* Dark slate blue */
-    --background-light: #1e293b; /* Slate blue */
-    --card-bg: #1e293b;         /* Card background */
-    --light-text: #f8fafc;      /* Almost white */
-    --medium-text: #cbd5e1;     /* Light slate */
-    --dark-text: #334155;       /* Dark slate */
+    --primary: #2563eb;
+    /* Vibrant blue */
+    --primary-light: #60a5fa;
+    /* Light blue */
+    --primary-dark: #1e40af;
+    /* Dark blue */
+    --secondary: #10b981;
+    /* Emerald green */
+    --secondary-light: #34d399;
+    /* Light green */
+    --accent: #f59e0b;
+    /* Amber */
+    --accent-light: #fbbf24;
+    /* Light amber */
+    --background-dark: #0f172a;
+    /* Dark slate blue */
+    --background-light: #1e293b;
+    /* Slate blue */
+    --card-bg: #1e293b;
+    /* Card background */
+    --light-text: #f8fafc;
+    /* Almost white */
+    --medium-text: #cbd5e1;
+    /* Light slate */
+    --dark-text: #334155;
+    /* Dark slate */
     --glass-bg: rgba(255, 255, 255, 0.05);
     --glass-border: rgba(255, 255, 255, 0.1);
-    --success: #10b981;         /* Green */
-    --error: #ef4444;           /* Red */
+    --success: #10b981;
+    /* Green */
+    --error: #ef4444;
+    /* Red */
 
     /* Fonts */
     --main-font: 'Poppins', sans-serif;
@@ -116,7 +131,8 @@ section {
 /* Removed the span::after element that was creating the underline effect */
 
 .underline {
-    display: none; /* Hide the underline element */
+    display: none;
+    /* Hide the underline element */
 }
 
 /* ===== BUTTONS ===== */
@@ -474,6 +490,7 @@ section {
         opacity: 0;
         transform: translateY(20px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -508,8 +525,10 @@ section {
     font-weight: 600;
     position: relative;
     display: inline-block;
-    white-space: nowrap; /* Prevent text from wrapping */
-    min-width: 18ch; /* Container width to fit the longest text */
+    white-space: nowrap;
+    /* Prevent text from wrapping */
+    min-width: 18ch;
+    /* Container width to fit the longest text */
 }
 
 .hero-content p {
@@ -549,9 +568,11 @@ section {
     0% {
         transform: translateY(0);
     }
+
     50% {
         transform: translateY(-20px);
     }
+
     100% {
         transform: translateY(0);
     }
@@ -561,6 +582,7 @@ section {
     from {
         opacity: 0;
     }
+
     to {
         opacity: 1;
     }

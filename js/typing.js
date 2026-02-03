@@ -1,11 +1,11 @@
 /*
-* Typing Animation JavaScript for Akash Prajapati's Portfolio
-* Author: Akash Prajapati
+* Typing Animation JavaScript for Ajay Kumar's Portfolio
+* Author: Ajay Kumar
 * Version: 1.0
 */
 
 // Wait for the DOM to be fully loaded
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     // Initialize typing animation
     initTypingAnimation();
 });

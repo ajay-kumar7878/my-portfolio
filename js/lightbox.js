@@ -1,6 +1,6 @@
 /*
-* Lightbox JavaScript for Akash Prajapati's Portfolio
-* Author: Akash Prajapati
+* Lightbox JavaScript for Ajay Kumar's Portfolio
+* Author: Ajay Kumar
 * Version: 1.1
 */
 
@@ -24,12 +24,12 @@ const ProjectLightbox = {
     }
 };
 
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
     // Create lightbox elements
     ProjectLightbox.createLightbox();
 
     // Initialize lightbox after modal is shown
-    document.addEventListener('click', function(e) {
+    document.addEventListener('click', function (e) {
         if (e.target && e.target.classList.contains('gallery-img') &&
             e.target.closest('.modal-gallery')) {
             ProjectLightbox.initLightbox(e.target);
@@ -38,7 +38,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 // Create lightbox elements
-ProjectLightbox.createLightbox = function() {
+ProjectLightbox.createLightbox = function () {
     // Create lightbox container if it doesn't exist
     if (!document.getElementById('project-lightbox')) {
         const lightbox = document.createElement('div');
@@ -95,7 +95,7 @@ ProjectLightbox.createLightbox = function() {
 }
 
 // Initialize lightbox with clicked image
-ProjectLightbox.initLightbox = function(clickedImg) {
+ProjectLightbox.initLightbox = function (clickedImg) {
     // Get the parent gallery container
     const galleryContainer = clickedImg.closest('.gallery-grid');
 
@@ -128,7 +128,7 @@ ProjectLightbox.initLightbox = function(clickedImg) {
 }
 
 // Close lightbox
-ProjectLightbox.closeLightbox = function() {
+ProjectLightbox.closeLightbox = function () {
     this.elements.lightbox.classList.remove('active');
     document.body.style.overflow = 'auto'; // Enable scrolling
 
@@ -141,7 +141,7 @@ ProjectLightbox.closeLightbox = function() {
 }
 
 // Navigate to previous image
-ProjectLightbox.prevImage = function() {
+ProjectLightbox.prevImage = function () {
     // Get current gallery context
     const { images, currentIndex } = this.currentGallery;
     const totalImages = images.length;
@@ -166,7 +166,7 @@ ProjectLightbox.prevImage = function() {
 }
 
 // Navigate to next image
-ProjectLightbox.nextImage = function() {
+ProjectLightbox.nextImage = function () {
     // Get current gallery context
     const { images, currentIndex } = this.currentGallery;
     const totalImages = images.length;
@@ -191,7 +191,7 @@ ProjectLightbox.nextImage = function() {
 }
 
 // Preload adjacent images for smoother navigation
-ProjectLightbox.preloadImages = function() {
+ProjectLightbox.preloadImages = function () {
     const { images, currentIndex } = this.currentGallery;
     const totalImages = images.length;
 
